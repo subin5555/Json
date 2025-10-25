@@ -1,0 +1,30 @@
+/* Hover effect for the white card */
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Hover effect for the button */
+.hover-btn {
+  transition: all 0.3s ease;
+}
+
+.hover-btn:hover {
+  background-color: #218838 !important;
+  /* darker green */
+  transform: scale(1.1);
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}

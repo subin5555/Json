@@ -1,0 +1,14 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "brideName": "Aisha",
+      "groomName": "Rahul",
+      "contact": "9876543210",
+      "email": "aisha@example.com",
+      "weddingDate": "2025-11-10",
+      "city": "Kochi"
+    }
+  ],
+  "plans": []
+}
